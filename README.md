@@ -63,7 +63,6 @@ I am interested in building systems that are useful, technically sound and respo
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-*This toolkit reflects technologies I have used or explored across projects and learning. It is not a claim of equal proficiency in every tool.*
 
 ## Selected Work
 
@@ -88,7 +87,6 @@ I am interested in building systems that are useful, technically sound and respo
 | [HarvestBridge Report Generator](https://github.com/Adelegan-JD/HarvestBridge-Report-Generator) | Excel data ingestion, KPI processing, analysis and automated PowerPoint reporting. | Project implementation |
 | [Aurona Academy](https://github.com/Adelegan-JD/auronaacademy) | Full-stack education and tutoring platform development. | Ongoing |
 
-*Project labels describe the work as documented in the repositories; they do not imply clinical validation, production certification or independently verified model performance.*
 
 ## Research Interests
 
