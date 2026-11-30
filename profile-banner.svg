@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">AI, genomics and healthcare technology banner</title>
+<desc id="desc">Abstract navy and electric-blue scientific network with a DNA helix, neural nodes and data wave.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071326"/><stop offset=".58" stop-color="#0b1d3b"/><stop offset="1" stop-color="#06101f"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#0ea5e9" stop-opacity=".3"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#38bdf8" opacity=".38"/></pattern>
+</defs>
+<rect width="1600" height="420" fill="url(#bg)"/><circle cx="1190" cy="190" r="330" fill="url(#glow)"/><rect width="1600" height="420" fill="url(#dots)" opacity=".42"/>
+<g fill="none" stroke="#087ac5" stroke-width="2" opacity=".55"><path d="M0 95H240l55-55h180l42-42"/><path d="M0 122h180l55-55h175"/><path d="M0 340c220-120 340 115 560 0s350-65 520 0 300 80 520-10"/></g>
+<g stroke="url(#cyan)" stroke-width="2" fill="none" opacity=".9">
+ <path d="M850 55L940 95 1030 45 1125 100 1210 55 1300 105 1390 55"/><path d="M940 95l-35 95 95 60 95-55 115 65 90-55 90 50"/><path d="M1030 45l-30 110 100 40 25-95"/><path d="M1125 100l-25 95 95 65 85-100 20-55"/>
+ <path d="M1180 0c-100 75-100 115 0 185s100 115 0 185M1280 0c100 75 100 115 0 185s-100 115 0 185" stroke-width="5"/>
+ <path d="M1180 0L1280 0M1138 45l184 0M1110 90l240 0M1100 135l260 0M1110 180l240 0M1138 225l184 0M1180 270l100 0M1220 315l20 0M1180 370l100 0" opacity=".6"/>
+</g>
+<g fill="#38bdf8"><circle cx="850" cy="55" r="5"/><circle cx="940" cy="95" r="5"/><circle cx="1030" cy="45" r="5"/><circle cx="1125" cy="100" r="5"/><circle cx="1210" cy="55" r="5"/><circle cx="1300" cy="105" r="5"/><circle cx="1390" cy="55" r="5"/><circle cx="1000" cy="155" r="4"/><circle cx="1100" cy="195" r="4"/><circle cx="1210" cy="260" r="4"/><circle cx="1360" cy="205" r="4"/></g>
+<g fill="none" stroke="#1d8bd1" stroke-width="1.5" opacity=".45"><path d="M720 290l65-35 65 35 65-35 65 35 65-35"/><path d="M785 255v75m65-40v75m65-110v75m65-40v75m65-110v75"/></g>
+<path d="M0 390c220-100 340 55 520-5s260-75 430-10 360 65 650-25" fill="none" stroke="#0284c7" stroke-width="2" opacity=".55"/>
+</svg>
